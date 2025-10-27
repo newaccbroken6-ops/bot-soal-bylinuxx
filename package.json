@@ -1,0 +1,15 @@
+{
+  "name": "free-fire-bot",
+  "version": "1.0.0",
+  "description": "Free Fire Bot Application",
+  "main": "api/index.py",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "python Nm.py",
+    "test": "python simple_test.py"
+  },
+  "keywords": ["free-fire", "bot", "game-bot"],
+  "author": "Linux",
+  "license": "ISC",
+  "type": "commonjs"
+}
